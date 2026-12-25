@@ -1,0 +1,49 @@
+{
+  "required": [
+    "GUIDE",
+    "APPENDIX"
+  ],
+  "documents": [
+    {
+      "id": "GUIDE",
+      "revision": "R2",
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "inventoryComplete": true,
+      "labels": [
+        "FIG-1",
+        "TAB-1"
+      ],
+      "refs": [
+        {
+          "targetId": "APPENDIX",
+          "targetRevision": "R1",
+          "label": "APP-1"
+        }
+      ]
+    },
+    {
+      "id": "APPENDIX",
+      "revision": "R1",
+      "digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "inventoryComplete": true,
+      "labels": [
+        "APP-1"
+      ],
+      "refs": []
+    }
+  ],
+  "approvals": [
+    {
+      "id": "GUIDE",
+      "revision": "R2",
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "decision": "APPROVED"
+    },
+    {
+      "id": "APPENDIX",
+      "revision": "R1",
+      "digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "decision": "APPROVED"
+    }
+  ]
+}
