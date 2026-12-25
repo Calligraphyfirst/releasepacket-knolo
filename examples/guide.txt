@@ -1,0 +1,5 @@
+Fictional release guide
+Revision R2
+FIG-1: Overview
+TAB-1: Operating range
+Reference: APPENDIX@R1:APP-1
