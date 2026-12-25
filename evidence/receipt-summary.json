@@ -1,0 +1,32 @@
+[
+  {
+    "rule": "scope",
+    "receipt": "qr_7d95adef6ac6445aa611d3c3",
+    "verified": true,
+    "redacted": true
+  },
+  {
+    "rule": "approval",
+    "receipt": "qr_6e9164b77bec46c19a81f253",
+    "verified": true,
+    "redacted": true
+  },
+  {
+    "rule": "labels",
+    "receipt": "qr_61c78240d15249fe9d7be390",
+    "verified": true,
+    "redacted": true
+  },
+  {
+    "rule": "xref",
+    "receipt": "qr_3ca0674ce66844d692bd35ef",
+    "verified": true,
+    "redacted": true
+  },
+  {
+    "rule": "decision",
+    "receipt": "qr_370472f6ec72492f9e125964",
+    "verified": true,
+    "redacted": true
+  }
+]

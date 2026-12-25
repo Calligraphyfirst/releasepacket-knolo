@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "scopes": {
+    "skills": {
+      "sha256": "d5155007109549cff41b5daf88b8cb5a6107a788f01b4a86562d78065585d236",
+      "stateRoot": "sha256-86bf7b40f247656de16b59eeb3f66dcda6c8f1aeed09c944435e5f3cb97df963",
+      "builtAt": "2026-12-24T15:29:48.060Z",
+      "sourceDigest": "1fa11e97b145eef95effe8e1220880e7df8ad64da1a8e4210b56b520d358f302"
+    }
+  },
+  "skipped": [],
+  "emptyDigests": {
+    "files": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "memory": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transcripts": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

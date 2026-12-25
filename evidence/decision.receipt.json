@@ -1,0 +1,120 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "d5155007109549cff41b5daf88b8cb5a6107a788f01b4a86562d78065585d236",
+    "stateRoot": "sha256-86bf7b40f247656de16b59eeb3f66dcda6c8f1aeed09c944435e5f3cb97df963"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_370472f6ec72492f9e125964",
+    "createdAt": "2026-12-24T15:30:29.120Z",
+    "imageId": "skills",
+    "byteSha256": "d5155007109549cff41b5daf88b8cb5a6107a788f01b4a86562d78065585d236",
+    "stateRoot": "sha256-86bf7b40f247656de16b59eeb3f66dcda6c8f1aeed09c944435e5f3cb97df963",
+    "query": "A PASS does not prove the actual artifact has the supplied hash",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 12,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-86bf7b40f247656de16b59eeb3f66dcda6c8f1aeed09c944435e5f3cb97df963",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "pass",
+              "phrase": false
+            },
+            {
+              "text": "does",
+              "phrase": false
+            },
+            {
+              "text": "prove",
+              "phrase": false
+            },
+            {
+              "text": "actual",
+              "phrase": false
+            },
+            {
+              "text": "artifact",
+              "phrase": false
+            },
+            {
+              "text": "supplied",
+              "phrase": false
+            },
+            {
+              "text": "hash",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-31b1c7979504c5da57f82294413bad682cfaf4f6e165d68affc8a153f2af1a38",
+      "hits": [
+        {
+          "objectId": "sha256-421497791771a996111ab0f864baa56d2975ad7f9902e59397532e6cf7317e50",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-10745a7a34e13855918adb08d6faf627ea37f51575a30d25561fc3655eba559c"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-86bf7b40f247656de16b59eeb3f66dcda6c8f1aeed09c944435e5f3cb97df963",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-31b1c7979504c5da57f82294413bad682cfaf4f6e165d68affc8a153f2af1a38",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-421497791771a996111ab0f864baa56d2975ad7f9902e59397532e6cf7317e50",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-55c025a9eefcd58c7754859b104a86573ecb3965fd1aff2ef080edd78b32424b"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-421497791771a996111ab0f864baa56d2975ad7f9902e59397532e6cf7317e50",
+        "start": 0,
+        "end": 679
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "d5155007109549cff41b5daf88b8cb5a6107a788f01b4a86562d78065585d236",
+    "stateRoot": "sha256-86bf7b40f247656de16b59eeb3f66dcda6c8f1aeed09c944435e5f3cb97df963"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_7d95adef6ac6445aa611d3c3",
+    "createdAt": "2026-12-24T15:30:28.692Z",
+    "imageId": "skills",
+    "byteSha256": "d5155007109549cff41b5daf88b8cb5a6107a788f01b4a86562d78065585d236",
+    "stateRoot": "sha256-86bf7b40f247656de16b59eeb3f66dcda6c8f1aeed09c944435e5f3cb97df963",
+    "query": "Never infer completeness from selected pages or a successful parser run",
+    "match": "any",
+    "hitCount": 2,
+    "durationMs": 68,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-86bf7b40f247656de16b59eeb3f66dcda6c8f1aeed09c944435e5f3cb97df963",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "any",
+          "terms": [
+            {
+              "text": "never",
+              "phrase": false
+            },
+            {
+              "text": "infer",
+              "phrase": false
+            },
+            {
+              "text": "completeness",
+              "phrase": false
+            },
+            {
+              "text": "selected",
+              "phrase": false
+            },
+            {
+              "text": "pages",
+              "phrase": false
+            },
+            {
+              "text": "successful",
+              "phrase": false
+            },
+            {
+              "text": "parser",
+              "phrase": false
+            },
+            {
+              "text": "run",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-8d1cb1d3259f4b79e302a63bafaea4550c3501bd79e8641356f3cf0ff12c1cfa",
+      "hits": [
+        {
+          "objectId": "sha256-2bbfcf87d3c16d598b24800f0c4f3525e062ddd33ab6c394d241d677dbf089ea",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-431753463f3bd5ec320c8738e1c7b98e56b393f8c7a4d68e4ab93b8d82973748",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-c2041a7e5fbd9c79f08fbcbb5829b72eb3b18d374c0092cb1cef899997480ae2"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-86bf7b40f247656de16b59eeb3f66dcda6c8f1aeed09c944435e5f3cb97df963",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-8d1cb1d3259f4b79e302a63bafaea4550c3501bd79e8641356f3cf0ff12c1cfa",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-2bbfcf87d3c16d598b24800f0c4f3525e062ddd33ab6c394d241d677dbf089ea",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-431753463f3bd5ec320c8738e1c7b98e56b393f8c7a4d68e4ab93b8d82973748",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-f4565874e975ba3e4b0b0e9783161abc3cde17a32a91ce046a1c532acae59195"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-2bbfcf87d3c16d598b24800f0c4f3525e062ddd33ab6c394d241d677dbf089ea",
+        "start": 0,
+        "end": 791
+      },
+      {
+        "objectId": "sha256-431753463f3bd5ec320c8738e1c7b98e56b393f8c7a4d68e4ab93b8d82973748",
+        "start": 0,
+        "end": 193
+      }
+    ]
+  }
+}

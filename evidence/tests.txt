@@ -1,0 +1,31 @@
+✔ clean (8.938192ms)
+✔ missing required (38.816562ms)
+✔ unexpected (3.808552ms)
+✔ duplicate doc (5.528178ms)
+✔ no scope (0.653528ms)
+✔ repeat scope (1.488266ms)
+✔ unknown extraction (0.335701ms)
+✔ missing ref inventory (0.386395ms)
+✔ missing approval (0.539153ms)
+✔ new revision (5.040931ms)
+✔ same rev new bytes (1.159568ms)
+✔ multiple approvals (0.331854ms)
+✔ rejected approval (0.29298ms)
+✔ duplicate labels (0.214583ms)
+✔ missing target (0.221155ms)
+✔ missing label (0.476776ms)
+✔ wrong cross revision (0.527942ms)
+✔ malformed ref (0.832313ms)
+✔ malformed hash (0.523433ms)
+✔ malformed label (0.226194ms)
+✔ invalid id (5.549005ms)
+✔ unexpected approval (0.192392ms)
+✔ order invariant clean packet (1.652795ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1242.958838

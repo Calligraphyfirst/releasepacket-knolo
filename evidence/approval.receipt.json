@@ -1,0 +1,120 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "d5155007109549cff41b5daf88b8cb5a6107a788f01b4a86562d78065585d236",
+    "stateRoot": "sha256-86bf7b40f247656de16b59eeb3f66dcda6c8f1aeed09c944435e5f3cb97df963"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_6e9164b77bec46c19a81f253",
+    "createdAt": "2026-12-24T15:30:28.819Z",
+    "imageId": "skills",
+    "byteSha256": "d5155007109549cff41b5daf88b8cb5a6107a788f01b4a86562d78065585d236",
+    "stateRoot": "sha256-86bf7b40f247656de16b59eeb3f66dcda6c8f1aeed09c944435e5f3cb97df963",
+    "query": "same revision with changed bytes different revision missing approval",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 59,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-86bf7b40f247656de16b59eeb3f66dcda6c8f1aeed09c944435e5f3cb97df963",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "same",
+              "phrase": false
+            },
+            {
+              "text": "revision",
+              "phrase": false
+            },
+            {
+              "text": "changed",
+              "phrase": false
+            },
+            {
+              "text": "bytes",
+              "phrase": false
+            },
+            {
+              "text": "different",
+              "phrase": false
+            },
+            {
+              "text": "missing",
+              "phrase": false
+            },
+            {
+              "text": "approval",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-dabaaf04a6d4c49a355b8570785da2b4aaf8372a3e6cfe3a30511c5e78e15cd5",
+      "hits": [
+        {
+          "objectId": "sha256-9916f44df1d461806395355c3e8a4b6974a17d4d0342bda8f6c179371b44713c",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-ae932094de95c078f06bbc52f3c06d7f75d4859796e49038218c1b5ee01218b7"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-86bf7b40f247656de16b59eeb3f66dcda6c8f1aeed09c944435e5f3cb97df963",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-dabaaf04a6d4c49a355b8570785da2b4aaf8372a3e6cfe3a30511c5e78e15cd5",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-9916f44df1d461806395355c3e8a4b6974a17d4d0342bda8f6c179371b44713c",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-e8ce9828fd47ae6a943be09a07ced5640d5512ed47c1f09b359b7170d97f0a1b"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-9916f44df1d461806395355c3e8a4b6974a17d4d0342bda8f6c179371b44713c",
+        "start": 0,
+        "end": 677
+      }
+    ]
+  }
+}

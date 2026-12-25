@@ -1,0 +1,20 @@
+{
+  "original": {
+    "status": "PASS",
+    "problems": []
+  },
+  "changed": {
+    "status": "HOLD",
+    "problems": [
+      {
+        "code": "STALE_APPROVAL",
+        "subject": "GUIDE",
+        "detail": "Approved revision or digest differs; do not infer approval from filename"
+      }
+    ]
+  },
+  "digests": {
+    "GUIDE": "731ca99d8727a452367755a89b7c07f1ba522022cfc45bf0d21ba6cf33eb963a",
+    "APPENDIX": "9387f99f7328d9ac5f09bff8d9d697ad6ad9b5add5cb95407d24336f0b506006"
+  }
+}
